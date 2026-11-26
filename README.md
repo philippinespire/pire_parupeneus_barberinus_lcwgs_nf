@@ -173,8 +173,7 @@ nextflow run main.nf -profile wahab -resume
 
 
 ### QA/QC plots
-The site frequency spectra from the pipeline look XX:
-
+The site frequency spectra from the pipeline look acceptable. Modern samples are lacking low frequency loci:
 ![sfs](nf-angsd-selection/results/fst/sfs_summary_all_datasets.png)
 
 QC plots. Reference allele frequencies aren't obviously different between Albatross and modern samples. Strand bias is good (5% expected false positive rate). The heterozygosity vs. depth plot show high diversity in low-depth modern and historical individuals, as expected from damage (not clear why also in modern). On the plus side, the depth vs. diversity relationship appears the same in both, and so is unlikely to bias the comparison.
@@ -200,13 +199,13 @@ snps_pruned_neutral	581027
 ```
 
 ### Sliding window FST
-Some regions have XX divergence through time (from all SNPs):
+Some divergence (~0.015) across the genome through time, with a few more strongly diverged (only to ~0.03) (from all SNPs):
 ![temporal fst sliding window](nf-angsd-selection/results/fst/PGal_all_callable_fst_manhattan.png)
 
-XX diverged regions with the putatively neutral set of loci:
+Similar diverged regions with the putatively neutral set of loci:
 ![neutral temporal fst sliding window](nf-angsd-selection/results/fst/PGal_callable_neutral_fst_manhattan.png)
 
-Weighted FST is [XX](nf-angsd-selection/results/fst/PGal_callable_neutral_hist_vs_mod.global_fst.txt), which is very slightly lower thans all SNPs at [XX](nf-angsd-selection/results/fst/PGal_all_callable_hist_vs_mod.global_fst.txt).
+Weighted FST is [0.01546](nf-angsd-selection/results/fst/PGal_callable_neutral_hist_vs_mod.global_fst.txt), which is very slightly lower than all SNPs at [0.01548](nf-angsd-selection/results/fst/PGal_all_callable_hist_vs_mod.global_fst.txt).
 
 ### Structure
 In the PCA, pcangsd picked K=2, which means only the first PC is significant. These are made from putatively neutral, LD-pruned loci. Some historical vs. modern divergence:
