@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+title: "pire_parupeneus_barberinus_lcwgs_nf: Nextflow population genomics and temporal selection analyses for Parupeneus barberinus"
+message: "If you use this repository or its workflows in your research, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Pinsky
+    given-names: Malin L.
+    affiliation: University of California, Santa Cruz
+  - family-names: Baldisimo
+    given-names: Jemelyn Grace
+    affiliation: Old Dominion University
+  - family-names: Dehasque
+    given-names: Marianne
+    affiliation: University of California, Santa Cruz
+repository-code: "https://github.com/philippinespire/pire_parupeneus_barberinus_lcwgs_nf"
+url: "https://github.com/philippinespire/pire_parupeneus_barberinus_lcwgs_nf"
+abstract: >-
+  Nextflow workflows (nf-trim-generode and nf-angsd-selection) and analysis
+  notes for low-coverage whole-genome sequencing (lcWGS) of historical
+  (Albatross Expedition) and modern Parupeneus barberinus samples from the
+  Philippines.
+keywords:
+  - population genomics
+  - low-coverage whole-genome sequencing
+  - historical DNA
+  - Nextflow
+  - ANGSD
+  - Parupeneus barberinus
+  - Philippines PIRE
+license: MIT
+version: "1.0.0"
+date-released: 2026-11-26
+references:
+  - type: software
+    title: "pire_parupeneus_barberinus_lcwgs"
+    authors:
+      - family-names: Baldisimo
+        given-names: Jemelyn Grace
+    repository-code: "https://github.com/philippinespire/pire_parupeneus_barberinus_lcwgs"

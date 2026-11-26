@@ -1,5 +1,5 @@
 # pire_parupeneus_barberinus_lcwgs_nf
-Nextflow pipelines run on Pbb PGal. Start from Jem Baldisimo's work on [pire_parupeneus_barberinus_lcwgs](https://github.com/philippinespire/pire_parupeneus_barberinus_lcwgs). Goal is to see if the new pipelines address the neutral Fst > all snp FST.
+Nextflow pipelines run on Pbb PGal. Start from Jem Baldisimo's work on [pire_parupeneus_barberinus_lcwgs](https://github.com/philippinespire/pire_parupeneus_barberinus_lcwgs). Also see [doi:10.5281/zenodo.21422194](https://doi.org/10.5281/zenodo.21422194).
 
 ## 1. nf-trim-generode
 Malin, November 2026
@@ -176,7 +176,7 @@ nextflow run main.nf -profile wahab -resume
 The site frequency spectra from the pipeline look acceptable. Modern samples are lacking low frequency loci:
 ![sfs](nf-angsd-selection/results/fst/sfs_summary_all_datasets.png)
 
-QC plots. Reference allele frequencies aren't obviously different between Albatross and modern samples. Strand bias is good (5% expected false positive rate). The heterozygosity vs. depth plot show high diversity in low-depth modern and historical individuals, as expected from damage (not clear why also in modern). On the plus side, the depth vs. diversity relationship appears the same in both, and so is unlikely to bias the comparison.
+QC plots. Reference allele frequencies aren't obviously different between Albatross and modern samples. Strand bias is good (5% expected false positive rate). The heterozygosity vs. depth plot show high diversity in low-depth modern and historical individuals, as expected from damage. The depth vs. diversity relationship appears the same in both, and so is unlikely to bias the comparison.
 ![qc plots](nf-angsd-selection/results/qc_bias/qc_bias_plots.png)
 ![het vs depth](nf-angsd-selection/results/qc_bias/ind_het_vs_depth.png)
 
