@@ -101,6 +101,8 @@ conda_cache/
 !**/nf-paralog/results/
 !**/nf-trim-generode/results/
 !**/nf-angsd-selection/results/
+!**/nf-angsd-selection/results/**/*.tsv
+
 # Ignore large_data inside the un-ignored results folder
 **/nf-paralog/results/large_data/
 **/nf-trim-generode/results/large_data/

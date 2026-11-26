@@ -1,0 +1,3 @@
+round	n_snps_tested	n_snps_ne_input	n_snps_chisq_fdr_lt_0_05	n_snps_cmh_fdr_lt_0_05	n_snps_selected_union	Ne_PGal
+1	2322192	2322192	314	0	314	568.03146402812
+2	2322192	2321878	314	0	314	573.101550381791
