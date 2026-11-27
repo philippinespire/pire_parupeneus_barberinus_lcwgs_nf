@@ -215,9 +215,16 @@ The admixture plot suggests a little historical vs. modern differentiation.
 ![admixture plot](nf-angsd-selection/results/PCAngsd/Pbb.admixture.png)
 
 ### Diversity
-Diversity increased through time at putatively neutral loci (no LD pruning here):
+Pi increased through time at putatively neutral loci (no LD pruning here):
 
 ![pi through time neutral](nf-angsd-selection/results/diversity/pi_historic_vs_modern_PGal_callable_neutral.png)
 
 Same for all SNPs:
 ![pi through time all](nf-angsd-selection/results/diversity/pi_historic_vs_modern_PGal_all_callable.png)
+
+Watterson's theta increased through time at putatively neutral loci (no LD pruning here):
+
+![tW through time neutral](nf-angsd-selection/results/diversity/tW_historic_vs_modern_PGal_callable_neutral.png)
+
+Same for all SNPs:
+![tW through time all](nf-angsd-selection/results/diversity/tW_historic_vs_modern_PGal_all_callable.png)
