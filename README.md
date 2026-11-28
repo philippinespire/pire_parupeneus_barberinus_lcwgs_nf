@@ -228,3 +228,9 @@ Watterson's theta increased through time at putatively neutral loci (no LD pruni
 
 Same for all SNPs:
 ![tW through time all](nf-angsd-selection/results/diversity/tW_historic_vs_modern_PGal_all_callable.png)
+
+Tajima's D increased through time at putatively neutral loci (no LD pruning):
+![D through time neutral](nf-angsd-selection/results/diversity/tajima_historic_vs_modern_PGal_callable_neutral.png)
+
+Same for all SNPs:
+![D through time all](nf-angsd-selection/results/diversity/tajima_historic_vs_modern_PGal_all_callable.png)
