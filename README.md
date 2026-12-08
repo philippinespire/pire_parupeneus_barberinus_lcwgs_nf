@@ -136,7 +136,7 @@ Percent masked:   25.10%
 Remove the 622G temporary work directory:
 ```
 du -h nf-trim-generode/ --max-depth=1
-rm -r nf-pipelines/nf-trim-generode/work/
+rm -r nf-trim-generode/work/
 ```
 ## 2 nf-angsd-selection
 Malin, 2026 November.
@@ -145,7 +145,7 @@ Start by copying over the pipeline from the repo:
 ```
 rsync -a --exclude='work/' --exclude='results/' --exclude='data' --exclude='.nextflow/' --exclude='.nextflow.log*' /archive/carpenterlab/pire/mpinsky/nf-pipelines/nf-angsd-selection/ nf-angsd-selection/
 cd nf-angsd-selection
-``````
+```
 
 Make a contig list for the Iridian genome, keeping only the first column when contig names have spaces in them:
 ```
@@ -171,8 +171,8 @@ cd /archive/carpenterlab/pire/mpinsky/pire_chromis_viridis_lcwgs/nf-pipelines/nf
 nextflow run main.nf -profile wahab -resume
 ```
 
-
-### QA/QC plots
+### 2.1 Plots
+#### QA/QC plots
 The site frequency spectra from the pipeline look acceptable. Modern samples are lacking low frequency loci:
 ![sfs](nf-angsd-selection/results/fst/sfs_summary_all_datasets.png)
 
@@ -181,7 +181,7 @@ QC plots. Reference allele frequencies aren't obviously different between Albatr
 ![het vs depth](nf-angsd-selection/results/qc_bias/ind_het_vs_depth.png)
 
 
-### Selection
+#### Selection
 A number of loci across the genome are flagged as being putatively under selection.
 ![chisq selection manhattan plot](nf-angsd-selection/results/selection/chisq_manhattan_PGal_final.png).
 
@@ -198,7 +198,7 @@ snps_pruned	581113
 snps_pruned_neutral	581027
 ```
 
-### Sliding window FST
+#### Sliding window FST
 Some divergence (~0.015) across the genome through time, with a few more strongly diverged (only to ~0.03) (from all SNPs):
 ![temporal fst sliding window](nf-angsd-selection/results/fst/PGal_all_callable_fst_manhattan.png)
 
@@ -207,14 +207,14 @@ Similar diverged regions with the putatively neutral set of loci:
 
 Weighted FST is [0.01546](nf-angsd-selection/results/fst/PGal_callable_neutral_hist_vs_mod.global_fst.txt), which is very slightly lower than all SNPs at [0.01548](nf-angsd-selection/results/fst/PGal_all_callable_hist_vs_mod.global_fst.txt).
 
-### Structure
+#### Structure
 In the PCA, pcangsd picked K=2, which means only the first PC is significant. These are made from putatively neutral, LD-pruned loci. Some historical vs. modern divergence:
 ![PCA](nf-angsd-selection/results/PCAngsd/Pbb.pcangsd.plot.png)
 
 The admixture plot suggests a little historical vs. modern differentiation.
 ![admixture plot](nf-angsd-selection/results/PCAngsd/Pbb.admixture.png)
 
-### Diversity
+#### Diversity
 Pi increased through time at putatively neutral loci (no LD pruning here):
 
 ![pi through time neutral](nf-angsd-selection/results/diversity/pi_historic_vs_modern_PGal_callable_neutral.png)
@@ -234,3 +234,10 @@ Tajima's D increased through time at putatively neutral loci (no LD pruning):
 
 Same for all SNPs:
 ![D through time all](nf-angsd-selection/results/diversity/tajima_historic_vs_modern_PGal_all_callable.png)
+
+### 2.2 Clean up
+Remove the 153G temporary work directory:
+```
+du -h nf-angsd-selection/ --max-depth=1
+rm -r nf-angsd-selection/work/
+```
