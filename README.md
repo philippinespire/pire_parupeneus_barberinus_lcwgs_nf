@@ -1,4 +1,6 @@
 # pire_parupeneus_barberinus_lcwgs_nf
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25597868.svg)](https://doi.org/10.5281/zenodo.25597868)
+
 Nextflow pipelines run on Pbb PGal. Start from Jem Baldisimo's work on [pire_parupeneus_barberinus_lcwgs](https://github.com/philippinespire/pire_parupeneus_barberinus_lcwgs).
 
 Analysis to accompany the paper:
