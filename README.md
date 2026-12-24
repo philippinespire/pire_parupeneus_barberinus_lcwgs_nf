@@ -1,6 +1,9 @@
 # pire_parupeneus_barberinus_lcwgs_nf
 Nextflow pipelines run on Pbb PGal. Start from Jem Baldisimo's work on [pire_parupeneus_barberinus_lcwgs](https://github.com/philippinespire/pire_parupeneus_barberinus_lcwgs). Also see [doi:10.5281/zenodo.21422194](https://doi.org/10.5281/zenodo.21422194).
 
+Analysis to accompany the paper:
+Baldisimo-Sepulveda, J., R. A. Abesamis, A. A. Bucol, R. D. Clark, M. Dehasque, K. S. Fitz, E. Garcia, C. Jablonski, G. Mazzei, I. R. Lopez, S. F. Magnuson, R. N. Muallil, L. R. Parenti, B. N. Reid, J. Rodriguez, M. L. Salvador, J. D. Selwyn, J. C. Whalen, C. E. Bird, M. L. Pinsky, K. E. Carpenter†. Winners and losers among coral reef fishes in Isla Verde, Philippines, after more than a century of environmental and anthropogenic change.
+
 ## 1. nf-trim-generode
 Malin, November 2026
 
